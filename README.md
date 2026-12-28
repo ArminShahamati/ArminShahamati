@@ -53,18 +53,18 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ArminShahamati&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=38BDAE&icon_color=38BDAE" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArminShahamati&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=38BDAE" />
-
 <img src="https://streak-stats.demolab.com?user=ArminShahamati&theme=dark&hide_border=true&background=0D1117&ring=38BDAE&fire=38BDAE&currStreakLabel=38BDAE" />
 
 </div>
 
-## 🏆 Trophies
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=ArminShahamati&theme=darkhub&no-frame=true&row=1&column=7" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArminShahamati/ArminShahamati/output/github-snake.svg" />
+  <img alt="github contribution snake" src="https://raw.githubusercontent.com/ArminShahamati/ArminShahamati/output/github-snake-light.svg" />
+</picture>
 
 </div>
 
