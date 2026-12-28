@@ -1,79 +1,85 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDAE&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Armin+Shahamati+%F0%9F%91%8B;AI-Native+Engineering+Leader;Agentic+Systems+Architect;Founder+%26+CTO+%40+ARSIN;Building+DealerWorks+%F0%9F%9A%97" alt="Typing SVG" />
+<img src="assets/hero.svg" alt="Armin Shahamati — AI-Native Engineering Leader · Agentic Systems Architect" width="100%" />
+
+<br/>
+
+[![Email](https://img.shields.io/badge/armin.shahamati70@gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:armin.shahamati70@gmail.com)
+&nbsp;
+[![X](https://img.shields.io/badge/@kingarmin01-0D1117?style=flat-square&logo=x&logoColor=white)](https://twitter.com/kingarmin01)
+&nbsp;
+![Location](https://img.shields.io/badge/Remote_·_US_time_zones-0D1117?style=flat-square&logo=googleearth&logoColor=38BDAE)
 
 </div>
 
-## 🚀 About Me
+## About
 
-- 🤖 **Founder & CTO at ARSIN** — I orchestrate a fleet of **20 specialized AI agents** that plan, design, code, test and review software, directing their work from requirements through release
-- 🚗 **Software Team Lead at [DealerWorks](https://github.com/DealerWorks)** — an AI-first Dealer Management System processing **$70M+ in monthly payments** across CDK, DealerTrack, Reynolds and Tekion
-- 🏠 Built AI maintenance-triage and dispatch agents at **Vendoroo.ai**, serving hundreds of property managers
-- 🥽 Exploring hands-free technician assistants on **smart glasses** (Meta Ray-Ban)
-- 🛠️ **13+ years** of engineering — **10+ products launched** across healthcare, PropTech, automotive fintech, blockchain, e-learning and travel
-- 🌍 Remote across US time zones · Persian, Turkish & English
-- 🎮 Off the keyboard: YouTube content creation, cybersecurity, gaming & running
-- 📫 Reach me: **armin.shahamati@outlook.com** · [@kingarmin01](https://twitter.com/kingarmin01)
+**13+ years** of engineering. **10+ products** shipped across healthcare, PropTech, automotive fintech, blockchain, e-learning and travel. These days I build software with fleets of AI agents — and build the fleets themselves.
 
-## 🛠️ Tech Stack
+- **Software Team Lead @ [DealerWorks](https://github.com/DealerWorks)** — AI-first Dealer Management System processing **$70M+/month** in payments. Text-to-pay, Apple Pay / Google Pay, ACH, BNPL, self-service check-in — integrated with CDK, DealerTrack, Reynolds & Tekion
+- **Founder & CTO @ ARSIN** — a team of **20 specialized AI agents** that plan, design, code, test and review software; I direct them from requirements through release
+- Prototyping hands-free technician assistants on **smart glasses** (Meta Ray-Ban)
+- Persian · Turkish · English
+
+## AI Agent Systems
+
+| System | What it does |
+|:--|:--|
+| **Hermes** | End-to-end engineering-team automation — intelligent agents covering everything a technical team does, from planning to shipping |
+| **Foreman** | .NET 9 orchestrator for the coding-agent fleet — Telegram remote control, live web dashboard, and a cross-model review gate: one model implements, another reviews |
+| **Payment agents** | AI integration agents automating payment posting & reconciliation across dealership DMS platforms |
+| **Maintenance triage** | Agents taking resident requests by SMS / email, troubleshooting, dispatching vendors and following up — built at Vendoroo.ai for hundreds of property managers |
+| **Voice receptionist** | Fully self-hosted AI phone agent — Twilio / Pipecat, Piper TTS, faster-whisper STT, local LLM |
+
+## Stack
 
 <div align="center">
 
-**AI & Agents**
+![Claude](https://img.shields.io/badge/Claude-0D1117?style=flat-square&logo=anthropic&logoColor=D97757)
+![OpenAI](https://img.shields.io/badge/OpenAI-0D1117?style=flat-square&logo=openai&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-0D1117?style=flat-square&logo=anthropic&logoColor=38BDAE)
+![Ollama](https://img.shields.io/badge/Ollama-0D1117?style=flat-square&logo=ollama&logoColor=white)
+![pgvector](https://img.shields.io/badge/RAG_+_pgvector-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1)
 
-![Claude](https://img.shields.io/badge/Anthropic_Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-1a1a2e?style=for-the-badge&logo=anthropic&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG_%2B_pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6)
+![C#](https://img.shields.io/badge/C%23-0D1117?style=flat-square&logo=dotnet&logoColor=512BD4)
+![.NET](https://img.shields.io/badge/.NET_9-0D1117?style=flat-square&logo=dotnet&logoColor=512BD4)
+![Rust](https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=F74C00)
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
+![NestJS](https://img.shields.io/badge/NestJS-0D1117?style=flat-square&logo=nestjs&logoColor=E0234E)
+![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=white)
 
-**Languages & Frameworks**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-
-**Data, Cloud & DevOps**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=icloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Redis](https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=DC382D)
+![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=47A248)
+![Kafka](https://img.shields.io/badge/Kafka-0D1117?style=flat-square&logo=apachekafka&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-0D1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![Azure](https://img.shields.io/badge/Azure-0D1117?style=flat-square&logo=icloud&logoColor=0078D4)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0D1117?style=flat-square&logo=kubernetes&logoColor=326CE5)
 
 </div>
 
-## 📊 GitHub Stats
+## Stats
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=ArminShahamati&theme=dark&hide_border=true&background=0D1117&ring=38BDAE&fire=38BDAE&currStreakLabel=38BDAE" />
-
-</div>
-
-## 🐍 Contribution Snake
-
-<div align="center">
+<img src="https://streak-stats.demolab.com?user=ArminShahamati&theme=dark&hide_border=true&background=0D1117&ring=38BDAE&fire=38BDAE&currStreakLabel=38BDAE" alt="GitHub streak" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArminShahamati/ArminShahamati/output/github-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/ArminShahamati/ArminShahamati/output/github-snake-light.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/ArminShahamati/ArminShahamati/output/github-snake-light.svg" />
 </picture>
 
 </div>
 
----
-
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=ArminShahamati&color=38BDAE&style=for-the-badge&label=Profile+Views" />
+<sub>
 
-*"Ship it, then make it better."* ⚡
+![Views](https://komarev.com/ghpvc/?username=ArminShahamati&color=38BDAE&style=flat-square&label=views) · *Ship it, then make it better.*
+
+</sub>
 
 </div>
